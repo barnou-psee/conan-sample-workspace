@@ -1,0 +1,7 @@
+packages:
+  - path: liba
+    ref: liba/0.1
+  - path: libb
+    ref: libb/0.1
+  - path: app1
+    ref: app1/0.1
