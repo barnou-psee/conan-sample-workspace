@@ -113,7 +113,7 @@ void liba_b(){
     #endif
 }
 
-void liba_print_vector(const std::vector<std::string> &strings) {
+void liba_b_print_vector(const std::vector<std::string> &strings) {
     for(std::vector<std::string>::const_iterator it = strings.begin(); it != strings.end(); ++it) {
         std::cout << "liba/0.1 " << *it << std::endl;
     }

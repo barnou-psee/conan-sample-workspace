@@ -32,6 +32,19 @@ class libaRecipe(ConanFile):
 
     def layout(self):
         cmake_layout(self)
+
+        self.cpp.source.components["liba_a"].includedirs = ["liba_a/include"]
+        self.cpp.build.components["liba_a"].libdirs = ["lib"]
+        self.cpp.build.components["liba_a"].libs = ["liba_a"]
+        self.cpp.build.components["liba_a"].set_property(
+            "cmake_target_name", "liba::a"
+        )
+        self.cpp.source.components["liba_b"].includedirs = ["liba_b/include"]
+        self.cpp.build.components["liba_b"].libdirs = ["lib"]
+        self.cpp.build.components["liba_b"].libs = ["liba_b"]
+        self.cpp.build.components["liba_b"].set_property(
+            "cmake_target_name", "liba::b"
+        )
     
     def generate(self):
         deps = CMakeDeps(self)
